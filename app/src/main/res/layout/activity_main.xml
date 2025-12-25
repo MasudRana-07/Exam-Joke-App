@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="3dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Exam Control System"
+        android:textSize="28dp"
+        android:textStyle="bold"
+        android:layout_marginBottom="24dp"/>
+
+    <Button
+        android:id="@+id/btnCopyPaste"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="CTRL + C / CTRL + V"
+        android:layout_marginBottom="22dp"/>
+
+    <Button
+        android:id="@+id/btnUndo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="CTRL + Z (Examiner)"/>
+
+</LinearLayout>
